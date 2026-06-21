@@ -106,7 +106,7 @@ If you end up using this .. for pretty much anything really, I'd be interested t
 - the test_mount.adf might not be building correctly.. it works in winuae, but my flashfloppy doesn't like booting it.. I just told winuae to create a bootable disk and copied everything from the test_mount disk to the winuae disk, then used that to boot.. messy, and I'll fix it once I figure out where the problem is. 
 - It would be nice to get it running on ks 2.0, and maybe os 3.0 as well.. but that's a ways off yet.
 - I'll see if I can't clean up the flash floppy emulation patch for winuae, but I really think it's broken something nasty inside winuae with df1 ;) 
-- The amiga hdd file MUST be called AMIGAHDD.IMG on the USB stick for the driver to find it. And it MUST be stored contiguously (at 32mb that's unlikely to be an issue), trying to handle fat32 chains in <512k of ram just isn't practical
+- The amiga hdd file MUST be called AMIGAHD.IMG on the USB stick for the driver to find it. And it MUST be stored contiguously (at 32mb that's unlikely to be an issue), trying to handle fat32 chains in <512k of ram just isn't practical
 
 ## Contributions
 
