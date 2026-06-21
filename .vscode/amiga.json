@@ -1,0 +1,15 @@
+{
+    "includePath": [
+        "${workspaceFolder}",
+        "C:\\Users\\Ozzy\\.antigravity\\extensions\\bartmanabyss.amiga-debug-1.8.2\\bin\\win32\\opt\\m68k-amiga-elf\\sys-include"
+    ],
+    "defines": [
+        "AMIGA",
+        "__amigaos__",
+        "__GNUC__"
+    ],
+    "shrinkler": {
+        "fast": "-h -o -1",
+        "slow": "-h -f dff180 -9"
+    }
+}

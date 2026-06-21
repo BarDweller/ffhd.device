@@ -1,0 +1,18 @@
+/* Gotek HDD */
+FFD0:
+   Device = ffhd.device
+   Unit = 0
+   Flags = 0x3F          /* See da.h for flag values */
+   Surfaces = 4
+   BlocksPerTrack = 32
+   Reserved = 2
+   LowCyl = 0
+   HighCyl = 511         /* 0 to 511 = 512 Cylinders = Exactly 32MB */
+   BufMemType = 2        /* CRITICAL: Must be 2 (CHIP RAM) for real hardware DMA! */
+   Buffers = 20
+   Mount = 1
+   DosType = 0x444f5300  /* OFS */
+   StackSize = 4000
+#
+
+

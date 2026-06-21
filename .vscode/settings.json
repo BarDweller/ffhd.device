@@ -1,0 +1,9 @@
+{
+    "C_Cpp.clang_tidy.enabled": false,
+    "C_Cpp.intelliSenseEngine": "default",
+    "amiga.program": "out/test_mount",
+    "makefile.configureOnOpen": false,
+    "[m68k]": {
+        "editor.rulers": []
+    }
+}
